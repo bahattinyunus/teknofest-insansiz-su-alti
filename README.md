@@ -203,3 +203,7 @@ python src/main.py
   <i>"Vatanın Mavi Sınırlarında, Otonom Bir Güç."</i>
 </p>
 
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
