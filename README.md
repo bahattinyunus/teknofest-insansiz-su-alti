@@ -1,3 +1,7 @@
+<!-- TEKNOFEST-REPOSITORY-NAME:START -->
+> **Canonical repository:** `teknofest-insansiz-su-alti-mavi-vatan`
+<!-- TEKNOFEST-REPOSITORY-NAME:END -->
+
 <p align="center">
   <a href="https://www.teknofest.org/">
     <img src="https://img.shields.io/badge/TEKNOFEST_PROJECT-ARAT_DYNAMICS-0B3D91?style=for-the-badge" alt="TEKNOFEST Project by Arat Dynamics" />
@@ -145,7 +149,7 @@ Sistemin kararlılığı, aşağıdaki temel mühendislik prensiplerine dayanmak
 
 ## 📂 Proje Mimarisi (Folder Structure)
 ```bash
-teknofest-insansiz-su-alti/
+teknofest-insansiz-su-alti-mavi-vatan/
 ├── config/             # Görev dosyaları ve PID parametreleri (JSON)
 ├── docs/               # Teknik dökümantasyon ve görseller
 │   ├── images/         # Proje banner, GCS mockup ve sonar çıktıları
@@ -192,7 +196,7 @@ graph TD
 ## 🚀 Hızlı Başlangıç
 ```bash
 # Repoyu klonla
-git clone https://github.com/bahattinyunus/teknofest-insansiz-su-alti
+git clone https://github.com/bahattinyunus/teknofest-insansiz-su-alti-mavi-vatan
 
 # Gereksinimleri yükle
 pip install -r requirements.txt
